@@ -204,6 +204,13 @@ public class AnthropicRequestBuilderTests
     }
 
     [Fact]
+    public void GatewayOptions_ShippedDefaultMaxTokens_Is16384()
+    {
+        // 兜底默认值：请求不传 max_tokens 时的输出上限（4096 会把长工具调用参数截断成空轮）
+        Assert.Equal(16384, new GatewayOptions().DefaultMaxTokens);
+    }
+
+    [Fact]
     public void Build_DataUriImage_MapsToImageBlock()
     {
         var builder = CreateBuilder();

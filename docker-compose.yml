@@ -46,6 +46,7 @@ services:
       # —— 可选：网关鉴权 / 默认模型 ——
       # CLAUDE_API_KEY: ${CLAUDE_API_KEY:-}
       CLAUDE_DEFAULT_MODEL: ${CLAUDE_DEFAULT_MODEL:-claude-haiku-4-5}
+      CLAUDE_DEFAULT_MAX_TOKENS: ${CLAUDE_DEFAULT_MAX_TOKENS:-16384}
       DOTNET_Logging__Console__FormatterName: simple
     volumes:
       - claude-state:/app/state

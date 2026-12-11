@@ -12,7 +12,7 @@ public sealed class GatewayOptions
     public string DefaultModel { get; set; } = "claude-haiku-4-5";
 
     /// <summary>上游 max_tokens 缺省值（Anthropic API 为必填项）。</summary>
-    public int DefaultMaxTokens { get; set; } = 4096;
+    public int DefaultMaxTokens { get; set; } = 16384;
 
     /// <summary>刷新获得新 token 后是否写回 Claude Code 的凭据文件（保持 CLI 与网关共用同一账号状态）。</summary>
     public bool WriteBackToCredentialsFile { get; set; } = true;

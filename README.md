@@ -302,7 +302,7 @@ llm = ChatOpenAI(
 | :--- | :--- | :--- |
 | `GATEWAY_API_KEY` / `CLAUDE_API_KEY` | *(空)* | 网关对外认证密钥，为空则允许任意请求 |
 | `CLAUDE_DEFAULT_MODEL` | `claude-haiku-4-5` | 未指定模型时的默认路由（自动解析到已发现的 Haiku） |
-| `CLAUDE_DEFAULT_MAX_TOKENS` | `4096` | Anthropic max_tokens 必填项缺省值 |
+| `CLAUDE_DEFAULT_MAX_TOKENS` | `16384` | Anthropic max_tokens 必填项缺省值（仅当请求未显式传 `max_tokens`/`max_completion_tokens` 时生效） |
 | `CLAUDE_WRITEBACK` | `true` | 刷新后是否原子化写回 Claude Code 凭据文件 |
 | `CLAUDE_CREDENTIALS_FILE` | `~/.claude/.credentials.json` | 凭据文件路径 |
 | `CLAUDE_REFRESH_TOKEN` | *(空)* | 无头部署显式 refresh token（优先级最高） |
